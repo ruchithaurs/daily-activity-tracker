@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Calendar, TrendingUp, ChevronLeft, ChevronRight, Edit3, Plus, Trash2, RotateCcw, X } from 'lucide-react';
 
 const DEFAULT_ACTIVITIES = [
-  { id: 'wakeup', name: 'Wake up early (before 5 AM)', color: '#FFB3BA', emoji: '🌅', startDate: null, endDate: null },
+  { id: 'wakeup', name: 'Wake up early', color: '#FFB3BA', emoji: '🌅', startDate: null, endDate: null },
   { id: 'exercise', name: 'Exercise', color: '#BAE1FF', emoji: '💪', startDate: null, endDate: null },
   { id: 'java', name: 'Java + DSA', color: '#BAFFC9', emoji: '💻', startDate: null, endDate: null },
   { id: 'corecs', name: 'Core CS', color: '#FFFFBA', emoji: '🖥️', startDate: null, endDate: null },
